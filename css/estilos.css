@@ -616,3 +616,72 @@ body.claro .footer-distributed {
         animation: none;
     }
 }
+
+
+/* Formulario de contacto */
+.formulario-contacto .form-control,
+.formulario-contacto .form-select {
+    background-color: var(--color-fondo);
+    color: var(--color-texto);
+    border: 1px solid var(--color-borde);
+    padding: 0.6rem 0.8rem;
+}
+
+.formulario-contacto .form-control::placeholder {
+    color: var(--color-texto-secundario);
+}
+
+.formulario-contacto .form-control:focus,
+.formulario-contacto .form-select:focus {
+    background-color: var(--color-fondo);
+    color: var(--color-texto);
+    border-color: var(--color-acento-cian);
+    box-shadow: 0 0 0 0.2rem rgba(0, 240, 255, 0.25);
+}
+
+/* Flecha del select visible sobre fondo oscuro y claro */
+.formulario-contacto .form-select {
+    --bs-form-select-bg-img: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3e%3cpath fill='none' stroke='%2300a8bd' stroke-linecap='round' stroke-linejoin='round' stroke-width='2' d='m2 5 6 6 6-6'/%3e%3c/svg%3e");
+}
+
+/* Casillas y botones de opción marcados: brillo neón como el título */
+.formulario-contacto .form-check-input:checked {
+    background-color: #fcee0a;
+    border-color: #fcee0a;
+    box-shadow: 0 0 6px #fcee0a, 0 0 14px #fcee0a;
+    animation: neon-check 2.5s ease-in-out infinite alternate;
+}
+
+/* Tilde y punto oscuros para que se vean sobre amarillo y rosa */
+.formulario-contacto .form-check-input:checked[type="checkbox"] {
+    --bs-form-check-bg-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3e%3cpath fill='none' stroke='%230d0f12' stroke-linecap='round' stroke-linejoin='round' stroke-width='3' d='m6 10 3 3 6-6'/%3e%3c/svg%3e");
+}
+
+.formulario-contacto .form-check-input:checked[type="radio"] {
+    --bs-form-check-bg-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='-4 -4 8 8'%3e%3ccircle r='2' fill='%230d0f12'/%3e%3c/svg%3e");
+}
+
+.formulario-contacto .form-check-input:focus {
+    border-color: var(--color-acento-cian);
+    box-shadow: 0 0 0 0.2rem rgba(0, 240, 255, 0.25);
+}
+
+/* Animación del brillo de las casillas marcadas (amarillo a rosa) */
+@keyframes neon-check {
+    from {
+        background-color: #fcee0a;
+        border-color: #fcee0a;
+        box-shadow: 0 0 6px #fcee0a, 0 0 14px #fcee0a;
+    }
+    to {
+        background-color: #ff2e97;
+        border-color: #ff2e97;
+        box-shadow: 0 0 6px #ff2e97, 0 0 14px #ff2e97;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .formulario-contacto .form-check-input:checked {
+        animation: none;
+    }
+}

@@ -9,8 +9,10 @@ function aplicarModo(claro) {
     }
 }
 
+    
+
 // Al cargar cada página se aplica el modo que quedó guardado
-aplicarModo(localStorage.getItem("modo") === "claro");
+aplicarModo(localStorage.getItem("modo") == "claro");
 
 if (botonModo) {
     botonModo.addEventListener("click", () => {
@@ -34,3 +36,28 @@ botonesVerMas.forEach((boton) => {
         boton.setAttribute("aria-expanded", !oculto);
     });
 });
+
+// Validación del formulario de consulta (contacto.html)
+// En las otras páginas no existe el formulario, así que no hace nada
+const formulario = document.querySelector(".formulario-contacto");
+
+if (formulario) {
+    const aviso = document.getElementById("mensaje-formulario");
+
+    formulario.addEventListener("submit", (evento) => {
+        // Se frena el envío para validar primero
+        evento.preventDefault();
+        formulario.classList.add("was-validated");
+
+        // checkValidity() es true si se cumplen todos los "required" y el formato del correo
+        if (formulario.checkValidity()) {
+            aviso.className = "alert alert-success";
+            aviso.textContent = "¡Gracias! Recibimos tu consulta y te vamos a responder por correo.";
+            formulario.reset();
+            formulario.classList.remove("was-validated");
+        } else {
+            aviso.className = "alert alert-danger";
+            aviso.textContent = "Faltan datos: revisá los campos marcados en rojo.";
+        }
+    });
+}
