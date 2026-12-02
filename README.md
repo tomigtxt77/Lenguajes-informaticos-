@@ -7,7 +7,7 @@
 
 Sitio web de turismo de **Night City**, una ciudad ficticia inspirada en el universo de *Cyberpunk*. Es el trabajo práctico de la materia **Lenguajes Informáticos 1** (UNAHUR, 2026), construido a lo largo de cuatro etapas: HTML, CSS, Bootstrap y JavaScript.
 
-**Autor:** [@tomigtxt77](https://github.com/tomigtxt77)
+**Autor:** [Tomas Garmendia](https://github.com/tomigtxt77)
 
 ## Índice
 
@@ -110,14 +110,6 @@ Se cargan desde Google Fonts: **Rajdhani** para títulos y navegación, y **Robo
 2. **Ver más / Ver menos:** en `lugares.html`, cada tarjeta despliega u oculta los datos de zona, actividades y motivo de visita. Actualiza también el atributo `aria-expanded`.
 3. **Validación del formulario:** en `contacto.html`, el formulario no se envía si hay campos vacíos o el correo es inválido. Muestra una alerta de error y marca los campos incompletos, y al completarlo bien muestra una alerta de éxito y limpia el formulario.
 
-## Accesibilidad
-
-- Atributo `lang="es"` y textos `alt` en todas las imágenes.
-- Cada campo del formulario tiene su `label` asociado, y los grupos de opciones usan `fieldset` y `legend`.
-- La navbar usa `aria-current="page"`, `aria-label` en el botón hamburguesa, y el botón "Ver más" actualiza `aria-expanded`.
-- El mensaje del formulario usa `role="alert"`.
-- Las animaciones se desactivan para quienes tienen activada la preferencia `prefers-reduced-motion`.
-- Los colores del modo claro se ajustaron para mantener el contraste del texto.
 
 ## Estructura del proyecto
 
@@ -148,11 +140,6 @@ No necesita instalación ni servidor.
 
 También podés usar la extensión **Live Server** de VS Code. Necesitás conexión a internet para cargar Bootstrap, las fuentes de Google y algunas imágenes externas.
 
-## Limitaciones y mejoras futuras
-
-- El formulario de contacto no tiene servidor: valida los datos pero no envía el mensaje a ningún lado.
-- Algunas imágenes se cargan desde sitios externos, y podrían dejar de estar disponibles. Una mejora sería guardarlas en una carpeta local.
-- Ideas para sumar: un buscador de distritos en `ciudad.html`, un carrusel de imágenes en el inicio y un mapa interactivo con los lugares de interés.
 
 ## Créditos y derechos
 
